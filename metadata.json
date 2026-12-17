@@ -1,8 +1,17 @@
 {
   "gallery_title": "Koni BAR Event Board",
   "gallery_description": "VRChat Dynamic Gallery",
-  "last_updated": "2026-12-17 07:43:28",
+  "last_updated": "2026-12-17 09:23:03",
   "images": [
+    {
+      "file_hash": "cac51d9f",
+      "date": "2026-12-17",
+      "title": "",
+      "description": "",
+      "category": "Uncategorized",
+      "tags": [],
+      "photographer": ""
+    },
     {
       "file_hash": "7ed15e2a",
       "date": "2026-12-17",
@@ -24,5 +33,6 @@
     "Landscape",
     "Group Photo",
     "EVENT"
-  ]
+  ],
+  "base_url": "https://joker041153-del.github.io/koni-bar-event-board"
 }
